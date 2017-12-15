@@ -12,8 +12,18 @@ Have own vehicle to come to location - Boolean
 Experience in- multi select
 
 Menu- job calendar
-Menu- Applied Jobs
-
+Calendar att
+Menu- Applied Jo
+List shows contractor name. Contract rules, date range, bid price, life
+Also I details it shows the same
+Menu- Accept Job
+Shows the employer name . Rating . Bid amount. Also first it shows the member details
+Menu- Rate Ur Contractor
+Shows the completed jobs and can able to rate the contractor
+Menu- Compliments
+Shows drop-down called related to and a text area for details
+Menu- About Us
+Details about us
 ## Rest Server
 
 ## Rule Manager
